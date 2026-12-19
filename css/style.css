@@ -32,4 +32,5 @@ nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--bg);
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .slogan{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-style:italic;color:var(--grey);font-size:21px;margin:0 0 16px}
+[id]{scroll-margin-top:90px}
 .links{columns:2;column-gap:32px}@media(max-width:700px){.links{columns:1}}
